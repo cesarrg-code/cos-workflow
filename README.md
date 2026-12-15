@@ -10,7 +10,7 @@ CoS-app is a ready-to-run project folder, not a Claude Code plugin — there's n
 2. **Open the unzipped folder in Claude Code** — `cd` into it and run `claude` in a terminal, or open it as the project folder in the desktop app.
 3. **Say one thing**:
 
-   > "set up CoS-app" / "run onboarding"
+   > "set up CoS-app"
 
    Do this in the same Claude Code session you have open in that folder — a different session won't have the folder open and can't run the conversation for you.
 
