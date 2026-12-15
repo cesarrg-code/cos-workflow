@@ -47,4 +47,4 @@ Plain `.md` files in whatever folder you point `onboarding` at — see [VAULT ST
 
 ---
 
-Built by César Rodríguez — [cesarrg.com](https://cesarrg.com). If you consuming this directly from Github, consider subscribing to [my newsletter](https://www.cesarrg.com/#/portal/signup). Questions or comments? Reach me at support@cesarrg.com.
+Built by César Rodríguez — [cesarrg.com](https://cesarrg.com). If you are consuming this directly from Github consider subscribing to [my newsletter](https://www.cesarrg.com/#/portal/signup). Questions or comments? Reach me at support@cesarrg.com.
