@@ -41,6 +41,10 @@ See [CONNECTORS.md](CONNECTORS.md). Microsoft 365 (Outlook email + Calendar) wor
 
 Plain `.md` files in whatever folder you point `onboarding` at — see [VAULT STRUCTURE.md](VAULT%20STRUCTURE.md). If that folder happens to be an Obsidian vault, it works fine as plain files inside it. Obsidian is never required and its CLI is never called.
 
+## Viewing your files (optional)
+
+Everything CoS-app writes is plain `.md` files — open, read, and edit them in any text editor, and the workflow runs exactly the same either way. But if you want a more pleasant way to browse and navigate them (linked notes, backlinks, a visual file tree, search across everything), download [Obsidian](https://obsidian.md) (free) and point it at the same folder you gave `onboarding`. Obsidian is just an optional choice for a better experience.
+
 ## Templates
 
 `templates/` has the standalone files `onboarding` and the other skills fill in: Workstream Tracker, Task Tracker, Decision Artifact, Delegates, and the Coordination Report format model.
